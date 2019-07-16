@@ -1,6 +1,6 @@
 **i168** とは、「艦これ」を適度に快適に、スマホでプレーするためのアプリです。
 
-<img src="https://raw.githubusercontent.com/otiai10/i168/master/i168.png" width="64%" />
+<img src="https://raw.githubusercontent.com/otiai10/i168/master/i168.png" width="100%" max-width="640px" />
 
 リンク集
 
